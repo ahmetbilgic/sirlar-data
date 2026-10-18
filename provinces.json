@@ -5,7 +5,7 @@
     "reminders_enabled": true,
     "min_supported_build": 0,
     "notice": "",
-    "era1_open": true
+    "era1_open": false
   },
   "schema_version": 1,
   "updatedAt": "2026-08-20",
